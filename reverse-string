@@ -1,0 +1,8 @@
+class Solution(object):
+    def reverseString(self, s):
+        t=[]
+        for i in range(len(s)//2):
+            print(s[i],s[-(i + 1)])
+            t.append(s[i])
+            s[i] = s[-(i+1)]
+            s[-(i+1)] = t[i]
